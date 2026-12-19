@@ -1,24 +1,22 @@
-[![Deploy CI](https://github.com/xwal/xwal.github.io/actions/workflows/deploy.yml/badge.svg?branch=source)](https://github.com/xwal/xwal.github.io/actions/workflows/deploy.yml) [![Gitalk](https://github.com/xwal/xwal.github.io/actions/workflows/Gitalk.yml/badge.svg)](https://github.com/xwal/xwal.github.io/actions/workflows/Gitalk.yml)
+[![Deploy CI](https://github.com/xwal/xwal.github.io/actions/workflows/deploy.yml/badge.svg?branch=source)](https://github.com/xwal/xwal.github.io/actions/workflows/deploy.yml)
 ## Installation
 
 ### Install Hexo
 
 ```shell
-$ fnm install lts-iron
-$ rbenv install
-$ corepack enable
-$ yarn global add hexo-cli
+$ fnm install
+$ npm install -g hexo-cli
 ```
 
 ### Install Dependency
 
 ```shell
-$ yarn install
-$ bundle install
+$ npm ci
 ```
 
 ### Upgrade Dependency to Latest Version
 
 ```shell
-$ yarn upgrade --latest
+$ npx npm-check-updates -u -x highlight.js
+$ npm install
 ```
