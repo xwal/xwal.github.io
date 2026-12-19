@@ -664,8 +664,8 @@ comments:
   # Available values: tabs | buttons
   style: tabs
   # Choose a comment system to be displayed by default.
-  # Available values: disqus | disqusjs | changyan | livere | gitalk | utterances
-  active: gitalk
+  # Available values: disqus | disqusjs | changyan | livere | utterances | giscus
+  active: giscus
   # Setting `true` means remembering the comment system selected by the visitor.
   storage: true
   # Lazyload all comment systems.
@@ -675,8 +675,6 @@ comments:
     #disqus:
     #  text: Load Disqus
     #  order: -1
-    #gitalk:
-    #  order: -2
 
 # Disqus
 # For more information: https://disqus.com
@@ -709,23 +707,6 @@ changyan:
 # LiveRe comments system
 # You can get your uid from https://livere.com/insight/myCode (General web site)
 livere_uid: # <your_uid>
-
-# Gitalk
-# For more information: https://gitalk.github.io
-gitalk:
-  enable: false
-  github_id: xwal
-  repo: xwal.github.io
-  client_id: 7468cea68feda45ca013
-  client_secret: ec0a5262da8e48c4393f7a3dac909e0e4d69d83b
-  admin_user: xwal
-  distraction_free_mode: true # Facebook-like distraction free mode
-  # When the official proxy is not available, you can change it to your own proxy address
-  proxy: https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token # This is official proxy address
-  # Gitalk's display language depends on user's browser or system environment
-  # If you want everyone visiting your site to see a uniform language, you can set a force language value
-  # Available values: en | es-ES | fr | ru | zh-CN | zh-TW
-  language:
 
 # Utterances
 # For more information: https://utteranc.es
